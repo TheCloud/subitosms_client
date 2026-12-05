@@ -129,6 +129,8 @@ final class Client
     {
         $context = stream_context_create(['http' => [
             'method' => 'POST',
+            'user_agent' => 'SubitoSMS-PHP/1.0.1',
+            'follow_location' => 0,
             'header' => "Content-Type: application/x-www-form-urlencoded\r\nAccept: text/plain\r\n",
             'content' => http_build_query($parameters, '', '&', PHP_QUERY_RFC3986),
             'timeout' => $timeout,
